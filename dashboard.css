@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #2195ee;
+    margin: 0;
+    padding: 0;
+}
+
+.form-box, .dashboard {
+    width: 350px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+input[type="submit"] {
+    background: #3a8ef0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+}
